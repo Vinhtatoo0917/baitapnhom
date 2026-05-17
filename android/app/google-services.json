@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "312408754495",
+    "project_id": "baitapnhom-18eba",
+    "storage_bucket": "baitapnhom-18eba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312408754495:android:1fe6068fdcaa86ae682b8a",
+        "android_client_info": {
+          "package_name": "com.example.baitapnhom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL7fU792ulUSyhZ-hd6OWDuErBIhUZeBc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
